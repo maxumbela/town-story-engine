@@ -1,0 +1,9 @@
+# Don't Leave Your Chair (`dont_leave_your_chair`)
+
+- **Duration:** 63.0 seconds (30 beats, 265 words)
+- **Voiceover:** User-provided `dont-leave-your-chair.mp3` (normalized & aligned to `audio/vo.wav` + `timings.json`)
+- **Cast:** `leo` (red), `mom` (mom), `mia` (mia), `gus` (gary), `kai` (kai), `ben` (ben)
+- **Sets:** `cafeteria`, `school_hall`, `dining_room`
+
+## Script
+In this town, if someone takes your seat, you sink forever. Yesterday, a kid stood up for pizza in the cafeteria. Another kid slid into his chair. Sparkles flashed, and he sank straight through the floor. Now everyone guards their chairs like gold. I'm Leo, the restless kid who never sits down. Kids laugh when I eat pizza standing in the hallway. There's only one loophole on the cafeteria sign. Steal a giant's chair, and the floor returns his victims. Nobody tries it, because Big Gus never stands up. Big Gus is a 12-foot giant who steals chairs for fun. Then Tuesday, he stomped straight into our dining room. Mom stood up for one second to fix the lamp. Big Gus slid into her favorite chair and grinned. Sparkles exploded, and Mom sank straight through the floor. I ran over and shoved him with both hands. He didn't even budge an inch. He just laughed and pointed at his 30-victim counter. My friend Mia waved a pizza slice in his face. He snatched it without lifting off the seat. That's when I realized I couldn't push him. I had to make him chase me. I grabbed my bike and Mom's cookie jar. I rode circles around him, holding cookies just past reach. Big Gus lunged one inch off his chair. I jumped off my bike and dove into his seat. Sparkles blasted the whole room. Mom and 30 kids popped straight out of the floor. Big Gus screamed and sank straight into the ground. Mom got her chair back, and I still eat standing up.
