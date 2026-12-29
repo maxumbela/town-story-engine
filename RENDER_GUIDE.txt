@@ -1,0 +1,44 @@
+============================================================
+DON'T BRAG — Town Story Engine Render Guide (Windows / Mac)
+============================================================
+
+1. PREREQUISITES (one-time on your PC)
+   - Extract town-story-engine-main.zip somewhere easy (e.g. Desktop).
+   - Install Python 3.11+ (with "Add to PATH"), FFmpeg, and Blender 4.2+.
+   - Open a terminal inside town-story-engine-main and run:
+       python setup_check.py --fix
+   - Run again to verify everything says [OK]:
+       python setup_check.py
+
+2. UNZIP THIS PROJECT INTO town-story-engine-main
+   - Extract dont_brag_project.zip directly into your town-story-engine-main folder
+     so that the clip lands at:
+       town-story-engine-main/bounce/clips/dont_brag/
+   - Included & already ready:
+       * script.txt          (218-word viral script)
+       * plan.json           (22 beats, verified 0 check problems)
+       * story.py            (engine loader)
+       * timings.json        (word-level timestamps synced to voiceover)
+       * audio/vo_raw.mp3    (generated narrator voiceover)
+       * audio/vo.wav        (52.0s trimmed & paced voice track)
+
+3. VERIFY STAGING (optional, takes ~5 seconds)
+   python make_video.py check dont_brag
+   (Should print: 0 problem(s))
+
+4. QUICK PREVIEW RENDER (540x960 + contact sheets, ~1-3 min)
+   python make_video.py preview dont_brag
+   Output: bounce/clips/dont_brag/out.mp4 + sheet_01.jpg ...
+
+5. FINAL FULL HD RENDER (1080x1920, 24fps, ~5-25 min)
+   python make_video.py final dont_brag
+   Output: bounce/clips/dont_brag/out.mp4
+
+   Tip: If your PC lags during render, open settings.json and set:
+       "render_jobs": 1
+
+6. OPTIONAL: ADD YOUR OWN BACKGROUND MUSIC
+   - Drop any instrumental MP3 (no vocals) at:
+       bounce/clips/dont_brag/audio/music.mp3
+   - Re-mix audio + captions in seconds without re-rendering Blender:
+       python make_video.py post dont_brag

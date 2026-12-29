@@ -1,0 +1,19 @@
+# your private stuff
+keys.env
+settings.json
+.env
+*.env
+!keys.example.env
+*.key
+*.pem
+# made while rendering
+__pycache__/
+*.pyc
+bounce/clips/*/
+!bounce/clips/.keep
+bounce/out/
+cast_lineup.png
+*.log
+
+# your own recording notes
+FILMING_NOTES.md
